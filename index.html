@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INOVIT - Partner Teknologi Digital Terpercaya untuk Bisnis Anda. Website, Mobile App, Custom Software, AI & Automation, IT Consulting.">
+    <meta name="keywords" content="INOVIT, IT Solutions Medan, Website Development, Mobile App, Custom Software, AI Automation, IT Consulting Indonesia">
+    <title>INOVIT - Solusi Digital untuk Bisnis yang Maju</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0a1628 0%, #0f2a47 50%, #0a1628 100%);
+        }
+        
+        .gradient-blue {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.2);
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(37, 99, 235, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(37, 99, 235, 0.6); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .grid-pattern {
+            background-image: 
+                linear-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(37, 99, 235, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white overflow-x-hidden">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-blue rounded-lg flex items-center justify-center">
+                        <span class="text-xl font-bold">IN</span>
+                    </div>
+                    <span class="text-2xl font-bold">INOVIT</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-300 hover:text-white transition">Layanan</a>
+                    <a href="#about" class="text-gray-300 hover:text-white transition">Tentang</a>
+                    <a href="#portfolio" class="text-gray-300 hover:text-white transition">Portofolio</a>
+                    <a href="#contact" class="gradient-blue px-6 py-2 rounded-full font-semibold hover:opacity-90 transition pulse-glow">Kontak</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative pt-20 grid-pattern">
+        <div class="max-w-7xl mx-auto px-6 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="inline-block glass px-4 py-2 rounded-full mb-6">
+                        <span class="text-sm text-blue-300">★ Partner Teknologi Terpercaya</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                        Solusi Digital untuk Bisnis yang <span class="text-gradient">Maju</span>
+                    </h1>
+                    <p class="text-xl text-gray-400 mb-8 leading-relaxed">
+                        Inovit hadir sebagai partner teknologi yang membantu bisnis Anda bertransformasi, berinovasi, dan tumbuh lebih cepat.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="gradient-blue px-8 py-4 rounded-full font-semibold text-lg text-center hover:opacity-90 transition pulse-glow">
+                            Konsultasi Gratis
+                        </a>
+                        <a href="#services" class="glass px-8 py-4 rounded-full font-semibold text-lg text-center hover:bg-white/10 transition">
+                            Lihat Layanan
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-8 mt-12">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-gradient">3+</div>
+                            <div class="text-gray-400 text-sm mt-1">Tahun Pengalaman</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-gradient">100+</div>
+                            <div class="text-gray-400 text-sm mt-1">Proyek Selesai</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-gradient">24/7</div>
+                            <div class="text-gray-400 text-sm mt-1">Support</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in relative">
+                    <div class="float-animation">
+                        <div class="glass rounded-3xl p-8 relative">
+                            <div class="w-full h-80 gradient-blue rounded-2xl flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-6xl font-bold mb-2">IN</div>
+                                    <div class="text-2xl font-semibold">INOVIT</div>
+                                    <div class="text-sm text-blue-200 mt-2">Inovasi IT, Solusi Tanpa Batas</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -top-4 -right-4 glass rounded-2xl p-4 float-animation" style="animation-delay: 1s;">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 glass rounded-2xl p-4 float-animation" style="animation-delay: 2s;">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block glass px-4 py-2 rounded-full mb-4">
+                    <span class="text-sm text-blue-300">Layanan Kami</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Solusi Digital Lengkap</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Kami menyediakan berbagai layanan teknologi untuk membantu bisnis Anda berkembang di era digital.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass rounded-3xl p-8 card-hover fade-in">
+                    <div class="w-16 h-16 gradient-blue rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Website & Web Application</h3>
+                    <p class="text-gray-400 mb-6">Desain modern, cepat, dan responsif untuk meningkatkan kehadiran online bisnis Anda.</p>
+                    <a href="#" class="text-blue-400 font-semibold hover:text-blue-300 transition flex items-center">
+                        Pelajari lebih lanjut
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="glass rounded-3xl p-8 card-hover fade-in">
+                    <div class="w-16 h-16 gradient-blue rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Mobile App Development</h3>
+                    <p class="text-gray-400 mb-6">Aplikasi Android & iOS berkualitas tinggi dengan performa optimal dan user experience terbaik.</p>
+                    <a href="#" class="text-blue-400 font-semibold hover:text-blue-300 transition flex items-center">
+                        Pelajari lebih lanjut
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="glass rounded-3xl p-8 card-hover fade-in">
+                    <div class="w-16 h-16 gradient-blue rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Custom Software Development</h3>
+                    <p class="text-gray-400 mb-6">Solusi perangkat lunak khusus yang disesuaikan dengan kebutuhan unik bisnis Anda.</p>
+                    <a href="#" class="text-blue-400 font-semibold hover:text-blue-300 transition flex items-center">
+                        Pelajari lebih lanjut
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="glass rounded-3xl p-8 card-hover fade-in">
+                    <div class="w-16 h-16 gradient-blue rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">AI & Automation</h3>
+                    <p class="text-gray-400 mb-6">Solusi kecerdasan buatan dan otomatisasi untuk meningkatkan efisiensi dan pertumbuhan bisnis.</p>
+                    <a href="#" class="text-blue-400 font-semibold hover:text-blue-300 transition flex items-center">
+                        Pelajari lebih lanjut
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="glass rounded-3xl p-8 card-hover fade-in">
+                    <div class="w-16 h-16 gradient-blue rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">IT Consulting</h3>
+                    <p class="text-gray-400 mb-6">Konsultasi teknologi dan digitalisasi untuk membantu bisnis Anda membuat keputusan strategis.</p>
+                    <a href="#" class="text-blue-400 font-semibold hover:text-blue-300 transition flex items-center">
+                        Pelajari lebih lanjut
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in">
+                    <div class="glass rounded-3xl p-8">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="gradient-blue rounded-2xl p-6 h-40"></div>
+                            <div class="glass rounded-2xl p-6 h-40 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-gradient">100%</div>
+                                    <div class="text-sm text-gray-400">Kepuasan Klien</div>
+                                </div>
+                            </div>
+                            <div class="glass rounded-2xl p-6 h-40 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold text-gradient">3+</div>
+                                    <div class="text-sm text-gray-400">Tahun Pengalaman</div>
+                                </div>
+                            </div>
+                            <div class="gradient-blue rounded-2xl p-6 h-40"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <div class="inline-block glass px-4 py-2 rounded-full mb-4">
+                        <span class="text-sm text-blue-300">Tentang INOVIT</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Partner Teknologi untuk Masa Depan</h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        INOVIT adalah perusahaan IT solutions yang berbasis di Medan, Indonesia. Kami berkomitmen untuk memberikan solusi teknologi terbaik yang membantu bisnis Anda bertransformasi dan tumbuh di era digital.
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Dengan tim profesional yang berpengalaman, kami siap membantu Anda dari tahap perencanaan hingga implementasi dan dukungan berkelanjutan.
+                    </p>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gradient">✓</div>
+                            <div class="text-gray-400 text-sm mt-2">Inovasi</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gradient">✓</div>
+                            <div class="text-gray-400 text-sm mt-2">Kualitas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gradient">✓</div>
+                            <div class="text-gray-400 text-sm mt-2">Kepercayaan</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-24 relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glass rounded-3xl p-12 text-center fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Siap Memulai Proyek Anda?</h2>
+                <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+                    Hubungi kami hari ini untuk konsultasi gratis dan temukan bagaimana kami dapat membantu bisnis Anda berkembang.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="mailto:teaminovit@gmail.com" class="gradient-blue px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition pulse-glow">
+                        Email Kami
+                    </a>
+                    <a href="https://wa.me/628385589294" target="_blank" class="glass px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/10 transition">
+                        WhatsApp
+                    </a>
+                </div>
+                <div class="flex justify-center space-x-6 mt-12">
+                    <a href="https://www.instagram.com/inovitid/" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white/10 transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white/10 transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white/10 transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 gradient-blue rounded-lg flex items-center justify-center">
+                            <span class="text-xl font-bold">IN</span>
+                        </div>
+                        <span class="text-2xl font-bold">INOVIT</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Inovasi IT, Solusi Tanpa Batas</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Layanan</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Website Development</a></li>
+                        <li><a href="#" class="hover:text-white transition">Mobile App</a></li>
+                        <li><a href="#" class="hover:text-white transition">Custom Software</a></li>
+                        <li><a href="#" class="hover:text-white transition">AI & Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Perusahaan</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-white transition">Karir</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6">Kontak</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li>Medan, Indonesia</li>
+                        <li>contact@inovit.id</li>
+                        <li>+62 812 3456 7890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2026 INOVIT. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(10, 22, 40, 0.95)';
+            } else {
+                nav.style.background = 'rgba(255, 255, 255, 0.05)';
+            }
+        });
+    </script>
+</body>
+</html>
